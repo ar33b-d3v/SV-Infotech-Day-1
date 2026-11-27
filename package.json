@@ -1,9 +1,10 @@
 {
   "name": "svinfo_projects",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "database.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "npx nodemon app.js"
   },
   "keywords": [],
   "author": "",
@@ -14,5 +15,8 @@
     "express": "^5.3.0",
     "mysql2": "^3.24.6",
     "mysql2-promise": "^0.1.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
   }
 }
